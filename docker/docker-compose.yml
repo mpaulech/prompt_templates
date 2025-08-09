@@ -1,0 +1,8 @@
+services:
+  markdown-nginx:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8080:80"
+    container_name: markdown_nginx
